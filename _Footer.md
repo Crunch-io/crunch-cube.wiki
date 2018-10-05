@@ -1,1 +1,1 @@
-Crunch Cube by Crunch.io
+Crunch Cube by Crunch.io![](https://github.com/Crunch-io/crunch-cube/blob/master/docs/source/_static/crunch_logo.png)
